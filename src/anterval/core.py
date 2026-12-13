@@ -112,10 +112,15 @@ class Interval[T]:
             return None
         return Interval(new_start_val, new_end_val, new_start_closed, new_end_closed)
 
-    def _is_empty(self) -> bool:
+    def is_empty(self) -> bool:
+        """Return ``True`` when the interval contains no values."""
         return self.start > self.end or (
             self.start == self.end and not (self.left_closed and self.right_closed)
         )
+
+    def _is_empty(self) -> bool:
+        """Alias for :meth:`is_empty` kept for backwards compatibility."""
+        return self.is_empty()
 
     def _unionable(self, other: Interval[T]) -> bool:
         """Return True when the intervals overlap or touch at a closed boundary."""
