@@ -45,7 +45,7 @@ with extensions and applications in statistics and matrix theory.
 
 Full reference:
 
-Jensen, S. T., and Styan, G. P. H. (2001).
+Jensen, S. T., and Styan, G. P. H. (1999).
 Some comments and a bibliography on the Laguerre-Samuelson inequality
 with extensions and applications in statistics and matrix theory.
 \n
