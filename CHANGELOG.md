@@ -8,15 +8,15 @@ This project follows Semantic Versioning.
 
 ### Added
 
-- 
+-
 
 ### Changed
 
-- 
+-
 
 ### Fixed
 
-- 
+-
 
 ## [0.1.0]
 
