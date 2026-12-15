@@ -2,11 +2,9 @@
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING
+from typing import Final
 
-if TYPE_CHECKING:
-    from typing import Final
-
+from .bounds import brunk_boyd_hawkins
 from .core import Interval
 
-__all__: Final[list[str]] = ["Interval"]
+__all__: Final[list[str]] = ["Interval", "brunk_boyd_hawkins"]

@@ -35,6 +35,7 @@ nav:
       - Basic Operations: how-to/basic-operations.md
       - Set Operations: how-to/set-operations.md
       - Property-Based Testing: how-to/property-testing.md
+      - Statistical Bounds: how-to/statistical-bounds.md
   - Reference:
       - API Reference: reference/api.md
   - Explanation:
