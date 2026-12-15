@@ -22,17 +22,17 @@ from anterval import Interval
 # Half-open [1, 3) by default
 interval = Interval(1, 3)
 
-interval.contains(2)   # True
-2 in interval          # True
-3 in interval          # False
+interval.contains(2)  # True
+2 in interval  # True
+3 in interval  # False
 
 # Choose closedness explicitly
 closed = Interval(1, 3, left_closed=True, right_closed=True)
-3 in closed            # True
+3 in closed  # True
 
 # Degenerate intervals
-Interval(5, 5).is_empty()               # True (default is [5, 5))
-Interval(5, 5, True, True).is_empty()   # False
+Interval(5, 5).is_empty()  # True (default is [5, 5))
+Interval(5, 5, True, True).is_empty()  # False
 ```
 
 ### Set operations
@@ -47,8 +47,8 @@ from anterval import Interval
 a = Interval(1, 4)
 b = Interval(3, 6)
 
-a.intersection(b)   # [3, 4)
-a.union(b)          # [1, 6)
+a.intersection(b)  # [3, 4)
+a.union(b)  # [1, 6)
 
 Interval(1, 2).intersection(Interval(5, 6))  # None
 ```
@@ -63,9 +63,9 @@ a = Interval(1, 3)
 b = Interval(1, 3)
 c = Interval(1, 3, right_closed=True)
 
-a == b          # True
-a == c          # False
-{Interval(1, 3), Interval(1, 3)}   # one element
+a == b  # True
+a == c  # False
+{Interval(1, 3), Interval(1, 3)}  # one element
 ```
 
 ### Minkowski addition
@@ -73,7 +73,7 @@ a == c          # False
 `+` combines interval bounds element-wise:
 
 ```python
-Interval(1, 3) + Interval(2, 5)   # [3, 8)
+Interval(1, 3) + Interval(2, 5)  # [3, 8)
 ```
 
 ## Testing
