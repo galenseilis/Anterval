@@ -25,3 +25,27 @@ for i, interval in enumerate(bounds, start=1):
 The function returns one closed interval for each order statistic.
 These intervals describe the mathematically possible range of each
 observation given the supplied summary statistics.
+
+## Mathematical attribution
+
+The bounds combine two classical results:
+
+- The Brunk inequalities provide bounds for the minimum and maximum
+  observations.
+- The Boyd-Hawkins inequalities provide bounds for the interior
+  order statistics.
+
+The standard deviation uses divisor n (population standard deviation).
+
+Reference:
+
+Jensen, S. T., and Styan, G. P. H. (1999).
+Some comments and a bibliography on the Laguerre-Samuelson inequality
+with extensions and applications in statistics and matrix theory.
+
+Full reference:
+
+Jensen, S. T., and Styan, G. P. H. (1999).
+Some comments and a bibliography on the Laguerre-Samuelson inequality
+with extensions and applications in statistics and matrix theory.
+\n

@@ -3,6 +3,7 @@ name: Deploy Docs to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -31,13 +32,14 @@ jobs:
           uv sync --group docs
       - name: Build docs
         run: |
-          uv run mkdocs build --strict
+          uv run zensical build --clean --strict
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
   deploy:
+    if: github.event_name == 'push'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
